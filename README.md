@@ -1,23 +1,45 @@
+
+<!-- ================= PROFILE HEADER ================= -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=240&section=header&text=JAY%20JATHAR&fontColor=ffffff&fontSize=68&fontAlignY=40&desc=React%20Developer&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="Jay Jathar, React Developer" />
+  <img src="./header.svg"
+       width="100%"
+       alt="Jay Jathar - Developer"/>
 </p>
 
+<!-- ================= TYPING ANIMATION ================= -->
+
 <p align="center">
-  <a href="https://jay-portfolio-eb329.web.app/"><img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-ffffff?style=for-the-badge" alt="View portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jay-jathar"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-30363d?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=40&lines=Building+Modern+Web+Experiences;Creating+Clean+and+Responsive+Interfaces;Turning+Ideas+Into+Code"
+    alt="Developer tagline"/>
 </p>
 
-<p align="center"><img src="./about.svg" width="100%" alt="About Jay" /></p>
-
-## Featured work
+<!-- ================= PROFILE LINKS ================= -->
 
 <p align="center">
-  <a href="https://github.com/JayJathar/DevOrbit"><img src="./devorbit.svg" width="49%" alt="DevOrbit" /></a>
-  <a href="https://github.com/JayJathar/React-projects"><img src="./react-projects.svg" width="49%" alt="React Projects" /></a>
+
+  <a href="https://jay-portfolio-eb329.web.app/">
+    <img
+      src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=000000"
+      alt="Portfolio"/>
+  </a>
+
+  &nbsp;&nbsp;
+
+  <a href="https://www.linkedin.com/in/jay-jathar/">
+    <img
+      src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=000000"
+      alt="LinkedIn"/>
+  </a>
+
 </p>
 
-## Toolbox
+<!-- ================= BOTTOM DIVIDER ================= -->
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,nodejs,express,mongodb,git,github&theme=dark" alt="React, JavaScript, HTML, CSS, Node.js, Express, MongoDB, Git, GitHub" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=1&section=footer"
+    width="85%"
+    alt="Divider"/>
 </p>
