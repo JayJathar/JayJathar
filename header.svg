@@ -1,0 +1,89 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="280" viewBox="0 0 1200 280">
+
+  <rect width="1200" height="280" fill="#000000"/>
+
+  <!-- Background Border -->
+  <rect x="3" y="3" width="1194" height="274"
+        rx="4" fill="none"
+        stroke="#333333" stroke-width="2"/>
+
+  <!-- Moving White Border -->
+  <rect x="3" y="3" width="1194" height="274"
+        rx="4" fill="none"
+        stroke="#ffffff"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-dasharray="180 2756">
+
+    <animate
+      attributeName="stroke-dashoffset"
+      from="0"
+      to="-2936"
+      dur="7s"
+      repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Main Name -->
+  <text x="600" y="112"
+        text-anchor="middle"
+        fill="#ffffff"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="68"
+        font-weight="700"
+        letter-spacing="7">
+    JAY JATHAR
+  </text>
+
+  <!-- Animated Developer Titles -->
+  <g text-anchor="middle"
+     fill="#aaaaaa"
+     font-family="Arial, Helvetica, sans-serif"
+     font-size="23"
+     font-weight="400"
+     letter-spacing="4">
+
+    <text x="600" y="175" opacity="0">
+      REACT.JS DEVELOPER
+      <animate attributeName="opacity"
+        values="0;1;1;0;0"
+        keyTimes="0;0.03;0.22;0.25;1"
+        dur="12s" begin="0s"
+        repeatCount="indefinite"/>
+    </text>
+
+    <text x="600" y="175" opacity="0">
+      FRONTEND DEVELOPER
+      <animate attributeName="opacity"
+        values="0;1;1;0;0"
+        keyTimes="0;0.03;0.22;0.25;1"
+        dur="12s" begin="3s"
+        repeatCount="indefinite"/>
+    </text>
+
+    <text x="600" y="175" opacity="0">
+      MERN STACK DEVELOPER
+      <animate attributeName="opacity"
+        values="0;1;1;0;0"
+        keyTimes="0;0.03;0.22;0.25;1"
+        dur="12s" begin="6s"
+        repeatCount="indefinite"/>
+    </text>
+
+    <text x="600" y="175" opacity="0">
+      UI DEVELOPER
+      <animate attributeName="opacity"
+        values="0;1;1;0;0"
+        keyTimes="0;0.03;0.22;0.25;1"
+        dur="12s" begin="9s"
+        repeatCount="indefinite"/>
+    </text>
+
+  </g>
+
+  <!-- Small Bottom Accent -->
+  <rect x="560" y="215" width="80" height="2"
+        fill="#ffffff" opacity="0.65"/>
+
+</svg>
